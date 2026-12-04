@@ -16,6 +16,9 @@ En esta version se añaden nuevas funciones que son presentadas en el video de a
   </a>
 </p>
 
+## Versión 2 del proyecto
+Al igual que en la versión anterior, en esta se añaden otras funciones y se implementa la comunicación inalámbrica a través del kit Lora.
+
 ## Uso de la Inteligencia Artificial
 Hemos usado un asistente de IA (Claude) como apoyo, sobre todo en las partes que la guía no resuelve y para depurar. En los pasos guiados solo lo hemos usado de forma puntual para localizar errores en nuestro código.
 ### Versión 1
@@ -32,3 +35,6 @@ La IA nos ha ayudado a:
 3. Hacer el programa más robusto, descartando líneas recibidas que llegan estropeadas.
 **¿Qué hemos aprendido?**
 Hemos aprendido cómo funciona una cola circular y por qué es útil para una media móvil. Además de cómo convertir ángulo y distancia en un gráfico de radar.
+
+### Versión 3
+La IA nos ha ayudado a:
