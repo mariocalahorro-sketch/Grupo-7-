@@ -16,7 +16,7 @@ En esta version se añaden nuevas funciones que son presentadas en el video de a
   </a>
 </p>
 
-## Versión 2 del proyecto
+## Versión 3 del proyecto
 Al igual que en la versión anterior, en esta se añaden otras funciones y se implementa la comunicación inalámbrica a través del kit Lora.
 
 ## Uso de la Inteligencia Artificial
