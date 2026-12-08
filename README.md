@@ -18,6 +18,11 @@ En esta version se añaden nuevas funciones que son presentadas en el video de a
 
 ## Versión 3 del proyecto
 Al igual que en la versión anterior, en esta se añaden otras funciones y se implementa la comunicación inalámbrica a través del kit Lora.
+<p align="center">
+  <a href="https://youtu.be/t0-YFKWQGtg">
+    <img src="https://img.youtube.com/vi/fqFUmdEEYDA/0.jpg" alt="Mira el video" width="400">
+  </a>
+</p>
 
 ## Uso de la Inteligencia Artificial
 Hemos usado un asistente de IA (Claude) como apoyo, sobre todo en las partes que la guía no resuelve y para depurar. En los pasos guiados solo lo hemos usado de forma puntual para localizar errores en nuestro código.
@@ -38,3 +43,8 @@ Hemos aprendido cómo funciona una cola circular y por qué es útil para una me
 
 ### Versión 3
 La IA nos ha ayudado a:
+1. Hacer que la interfaz se abra aunque las placas no estén conectadas, con try/except al abrir los puertos serie.
+2. Mejorar el aspecto y la distribución de la interfaz, agrupando los controles en recuadros según su función.
+3. Corregir errores del código, como los de comunicación por el puerto serie y los que hacían que el programa se cerrara.
+**¿Qué hemos aprendido?**
+Hemos aprendido a evitar que un programa se cierre cuando falla algo, usando try/except. También a organizar una interfaz con Frame, LabelFrame y grid, y a incrustar varias gráficas de Matplotlib en la misma ventana de Tkinter.
